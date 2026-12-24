@@ -19,8 +19,8 @@ main {
 	padding: 1rem
 }
 
-a { color: #98e2fd; }
-a:visited { color: #d898fd; }
+li > a { color: #98e2fd; }
+li > a:visited { color: #d898fd; }
 
 h1,
 h2,
