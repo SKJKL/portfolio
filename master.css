@@ -22,8 +22,12 @@ main {
 a { color: #98e2fd; }
 a:visited { color: #d898fd; }
 
-header li > a:visited { color: white; }
-nav li > a:visited { color: white; }
+header h1 > a,
+header h1 > a:visited
+  { color: rgb(6, 40, 82); }
+nav li > a, 
+nav li > a:visited 
+  { color: white; }
 
 h1,
 h2,
