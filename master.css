@@ -19,8 +19,8 @@ main {
 	padding: 1rem
 }
 
-li > a { color: #98e2fd; }
-li > a:visited { color: #d898fd; }
+a { color: #98e2fd; }
+a:visited { color: #d898fd; }
 
 header li > a:visited { color: white; }
 nav li > a:visited { color: white; }
@@ -156,11 +156,13 @@ main,
   margin: 0 auto;
 }
 
-#ps-img {
+#ps-img,
+#orca-img {
   filter: drop-shadow(1px 1px   2px white)
           drop-shadow(-1px 1px  2px white)
           drop-shadow(1px -1px  2px white)
           drop-shadow(-1px -1px 2px white);
+  max-height: 300px;
 }
 #cypy-img {
   display: block;
@@ -176,6 +178,16 @@ main,
   padding: 15px;
   position: relative;
   text-align: center;
+}
+#orca-img-cont {
+  text-align: center;
+}
+
+#sds-img-cont {
+  text-align: center;
+}
+#sds-img {
+  max-height: 300px;
 }
 
 #image {
@@ -212,8 +224,16 @@ nav ul {
 
 nav li {
   display: inline-block;
-	border: 3px white solid;
+	border: 3px rgb(0, 23, 51) solid;
+  background: rgb(6, 40, 82);
+  color: white;
 	/* box-shadow: 3px 3px grey; */
+}
+.current {
+  background: #035e75;
+  color: white;
+  border: 3px white solid;
+  
 }
 
 @keyframes slideButton {
