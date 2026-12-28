@@ -154,10 +154,10 @@ main,
 }
 
 #ps-img {
-  filter: drop-shadow(1px 1px   1px white)
-          drop-shadow(-1px 1px  1px white)
-          drop-shadow(1px -1px  1px white)
-          drop-shadow(-1px -1px 1px white);
+  filter: drop-shadow(1px 1px   2px white)
+          drop-shadow(-1px 1px  2px white)
+          drop-shadow(1px -1px  2px white)
+          drop-shadow(-1px -1px 2px white);
 }
 #cypy-img {
   display: block;
@@ -196,7 +196,7 @@ header {
 }
 
 header > h1 {
-  padding: 10px;
+  padding: 10px 20px;
 }
 
 nav {
