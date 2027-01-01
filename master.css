@@ -60,13 +60,19 @@ header {
   display: none;
 }
 
+#li-logo { max-height: 45px; }
+#li-logo-cont {
+  float: right;
+}
+
+
 header h1 > a,
 header h1 > a:visited
   { color: rgb(6, 40, 82); }
 nav {
   & ul {
     background: rgb(6, 40, 82);
-    padding: 5px 0;
+    padding: 5px;
     & li {
       display: inline-block;
       border: 3px rgb(0, 23, 51) solid;
@@ -203,8 +209,8 @@ section > ul {
  */
 
 footer {
-  background: var(--c-back);
-  color: var(--c-color);
+  background: var(--c-nav-back);
+  color: white;
   border-top: 1px solid #ddd;
   padding: 15px;
 }
@@ -226,12 +232,6 @@ footer {
 .img-cont { text-align: center; }
 
 #sds-img { max-height: 300px; }
-
-#li-logo { max-height: 45px; }
-#li-logo-cont {
-  float: right;
-}
-
 
 #sys-img-cont {
 	@media not (prefers-reduced-motion) {
